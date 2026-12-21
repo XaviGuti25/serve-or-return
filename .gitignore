@@ -1,0 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.twbr
+data/processed/player_matches.csv
+data/processed/matches_clean.csv
+data/processed/match_shap.csv
